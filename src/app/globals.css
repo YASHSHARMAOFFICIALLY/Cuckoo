@@ -41,13 +41,14 @@
   box-shadow: var(--shadow-card);
 }
 
-/* key-phrase highlight: accent text over a soft logo-blue underline */
+/* key phrase: accent text with a soft logo-blue underline */
 @utility hl {
   color: var(--color-accent);
-  background: linear-gradient(to top, rgb(5 144 249 / 0.22) 0.14em, transparent 0.14em);
-  padding-inline: 0.04em;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
+  text-decoration: underline;
+  text-decoration-color: rgb(5 144 249 / 0.35);
+  text-decoration-thickness: 0.08em;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 0.12em;
 }
 
 @utility lift {
@@ -100,29 +101,6 @@ section[id] {
   animation: fade-up 450ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
-/* hero preview columns */
-@keyframes scroll-up {
-  to {
-    transform: translateY(-50%);
-  }
-}
-/* only fade the top, where columns run under the nav */
-@media (width >= 64rem) {
-  .marquee {
-    mask-image: linear-gradient(to bottom, transparent, #000 16%);
-  }
-}
-.marquee-track {
-  animation: scroll-up 40s linear infinite;
-}
-.marquee-track[data-reverse] {
-  animation-direction: reverse;
-  animation-delay: -13s; /* stagger against the first column */
-}
-.marquee:hover .marquee-track {
-  animation-play-state: paused;
-}
-
 details > summary {
   list-style: none;
 }
@@ -133,9 +111,6 @@ details > summary::-webkit-details-marker {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-  .marquee-track {
-    animation: none;
   }
   [data-reveal],
   .fade-up {
