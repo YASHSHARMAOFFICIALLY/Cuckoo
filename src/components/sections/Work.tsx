@@ -7,7 +7,7 @@ import { projects } from "@/content/projects";
 export default function Work() {
   return (
     <section id="work" className="wrap py-20 sm:py-24">
-      <SectionHeading eyebrow="Selected work" title="Recent things we've shipped." sub="Live products, built end to end." />
+      <SectionHeading eyebrow="Selected work" title="Recent things we've shipped." hl="shipped" sub="Live products, built end to end." />
       <div className="mt-14 grid gap-6 md:grid-cols-2">
         {projects.map((p) => (
           <Reveal key={p.name} className="h-full">
@@ -28,12 +28,12 @@ export default function Work() {
               </div>
               <div className="flex flex-1 items-start justify-between gap-6 p-6 sm:p-7">
                 <div>
-                  <p className="text-sm font-medium text-muted">{p.tag}</p>
-                  <h3 className="mt-1 text-xl font-semibold tracking-[-0.02em]">{p.name}</h3>
-                  <p className="mt-2 text-base leading-relaxed text-zinc-600">{p.caption}</p>
+                  <p className="text-sm font-semibold text-accent">{p.tag}</p>
+                  <h3 className="mt-1 text-xl font-bold tracking-[-0.02em] text-ink">{p.name}</h3>
+                  <p className="mt-2 text-base leading-relaxed text-muted">{p.caption}</p>
                 </div>
                 <span
-                  className="grid size-10 shrink-0 place-items-center rounded-full border border-line text-ink transition-colors duration-200 group-hover:border-ink group-hover:bg-ink group-hover:text-white"
+                  className="grid size-10 shrink-0 place-items-center rounded-full border border-line text-ink transition-colors duration-200 group-hover:border-accent group-hover:bg-accent group-hover:text-white"
                   aria-hidden
                 >
                   <svg viewBox="0 0 16 16" fill="none" className="size-3.5">

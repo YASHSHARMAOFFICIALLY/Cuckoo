@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Logo from "@/components/ui/Logo";
 
 const EMAIL = "yashsharmaofficially@gmail.com";
 const socials = [
@@ -18,9 +18,7 @@ export default function Footer() {
   return (
     <footer className="border-t border-line">
       <div className="wrap flex flex-col gap-6 py-10 sm:flex-row sm:items-center sm:justify-between">
-        <Link href="/" className="text-lg font-semibold tracking-[-0.03em]">
-          cuckoo<span className="text-accent">.</span>
-        </Link>
+        <Logo className="h-8" />
         <div className="flex flex-wrap items-center gap-3">
           <a
             href="https://usefulshelf.co/?utm_source=cuckoo.agency&amp;utm_medium=referral&amp;utm_campaign=badge&amp;utm_content=lime"
@@ -51,7 +49,7 @@ export default function Footer() {
           </a>
         </div>
         <div className="flex items-center gap-2">
-          <a href={`mailto:${EMAIL}`} className="mr-2 text-base text-muted transition-colors hover:text-ink">
+          <a href={`mailto:${EMAIL}`} className="mr-2 text-base text-muted transition-colors hover:text-accent">
             {EMAIL}
           </a>
           {socials.map((s) => (

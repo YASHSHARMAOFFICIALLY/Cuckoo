@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import CallButton from "@/components/ui/CallButton";
+import Logo from "@/components/ui/Logo";
 
 const links = ["work", "services", "process", "faq"];
 const label = (l: string) => (l === "faq" ? "FAQ" : l);
@@ -27,13 +28,11 @@ export default function Nav() {
           aria-label="Main"
           className="mx-auto flex h-16 max-w-[1600px] items-center justify-between gap-6 rounded-full border border-transparent px-5 lg:px-12 transition-[max-width,height,transform,background-color,border-color,box-shadow,padding] duration-300 ease-out sm:px-8 motion-reduce:transition-none group-data-scrolled:h-14 group-data-scrolled:max-w-[760px] group-data-scrolled:translate-y-3 group-data-scrolled:border-line group-data-scrolled:bg-white/70 group-data-scrolled:pr-2 group-data-scrolled:pl-6 group-data-scrolled:shadow-[0_8px_30px_-12px_rgb(24_24_27/0.18)] group-data-scrolled:backdrop-blur-xl sm:group-data-scrolled:pr-2 lg:group-data-scrolled:pl-6"
         >
-          <Link href="/" className="text-2xl font-semibold tracking-[-0.03em]">
-            cuckoo<span className="text-accent">.</span>
-          </Link>
+          <Logo priority />
           <ul className="hidden items-center gap-7 md:flex">
             {links.map((l) => (
               <li key={l}>
-                <Link href={`/#${l}`} className="text-base font-medium text-muted capitalize transition-colors hover:text-ink">
+                <Link href={`/#${l}`} className="text-base font-medium text-ink/75 capitalize transition-colors hover:text-accent">
                   {label(l)}
                 </Link>
               </li>
@@ -68,9 +67,7 @@ export default function Nav() {
           className="fixed inset-0 z-[60] flex flex-col bg-paper md:hidden"
         >
           <div className="flex h-16 items-center justify-between px-5 sm:px-8">
-            <Link href="/" onClick={close} className="text-2xl font-semibold tracking-[-0.03em]">
-              cuckoo<span className="text-accent">.</span>
-            </Link>
+            <Logo onClick={close} />
             <button
               type="button"
               aria-label="Close menu"

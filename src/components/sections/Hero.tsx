@@ -30,22 +30,22 @@ export default function Hero() {
   return (
     <section id="top" className="wrap grid grid-cols-1 items-center gap-16 pt-20 pb-16 sm:pt-24 sm:grid-cols-2 lg:grid-cols-[1fr_1fr] lg:pt-20 lg:pb-16">
       <div className="fade-up">
-        <p className="inline-flex items-center gap-2 rounded-full border border-line px-3 py-1.5 text-sm font-medium text-zinc-600">
-          <span className="size-2 rounded-full bg-accent ring-4 ring-accent/15" aria-hidden />
+        <p className="inline-flex items-center gap-2 rounded-full border border-line px-3 py-1.5 text-sm font-semibold text-ink">
+          <span className="size-2 rounded-full bg-brand ring-4 ring-brand/20" aria-hidden />
           Booking new projects
         </p>
-        <h1 className="mt-7 text-[2.75rem] leading-[1.02] font-semibold tracking-[-0.045em] text-balance sm:text-6xl lg:text-[4.5rem] xl:text-[5.25rem]">
-          Your idea, designed, built and live in weeks.
+        <h1 className="mt-7 text-[2.75rem] leading-[1.02] font-bold tracking-[-0.045em] text-balance text-ink sm:text-6xl lg:text-[4.5rem] xl:text-[5.25rem]">
+          Your idea, designed, built and <span className="hl">live in weeks</span>.
         </h1>
-        <p className="mt-6 max-w-[38rem] text-lg leading-relaxed text-pretty text-zinc-600 sm:text-xl">
-          We design and build landing pages and MVPs for founders, from first sketch to production. You keep every file.
+        <p className="mt-6 max-w-[38rem] text-lg leading-relaxed text-pretty text-muted sm:text-xl">
+          We design and build landing pages and MVPs for founders, from first sketch to production. <strong className="font-semibold text-ink">You keep every file.</strong>
         </p>
         {/* mobile: equal-width stacked buttons on one edge; sm+: side by side */}
         <div className="mt-10 grid grid-cols-1 gap-3 sm:flex sm:flex-wrap sm:items-center">
           <CallButton className="justify-center sm:justify-start">Book a free 15-min call</CallButton>
           <Link
             href="/#work"
-            className="inline-flex h-12 items-center justify-center rounded-full bg-zinc-800 px-6 text-base font-semibold text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.12),0_1px_2px_rgb(24_24_27/0.2)] transition-colors hover:bg-zinc-700"
+            className="inline-flex h-12 items-center justify-center rounded-full bg-ink px-6 text-base font-semibold text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.12),0_1px_2px_rgb(24_24_27/0.2)] transition-colors hover:bg-ink/85"
           >
             See our work
           </Link>

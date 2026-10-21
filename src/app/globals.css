@@ -3,12 +3,16 @@
 @theme {
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
 
-  --color-ink: #18181b;
-  --color-muted: #71717a;
-  --color-line: #e4e4e7;
-  --color-paper: #f7f7f5;
-  --color-accent: #ff6b00;
-  --color-accent-hover: #f06400;
+  --color-ink: #0a1424;
+  --color-muted: #525c6b; /* 6.9:1 on white, 6.3:1 on tint */
+  --color-line: #dde5ee;
+  --color-paper: #f3f8fd;
+  --color-tint: #eaf4fe;
+  /* brand = exact logo blue, for graphics and large shapes (3.4:1 on white).
+     accent = same hue darkened for text and buttons: 5.3:1 against white. */
+  --color-brand: #0590f9;
+  --color-accent: #0b6bcb;
+  --color-accent-hover: #0959a8;
 
   --text-hero: 3.5rem;
   --text-h2: 3rem;
@@ -35,6 +39,15 @@
   border: 1px solid var(--color-line);
   background: #fff;
   box-shadow: var(--shadow-card);
+}
+
+/* key-phrase highlight: accent text over a soft logo-blue underline */
+@utility hl {
+  color: var(--color-accent);
+  background: linear-gradient(to top, rgb(5 144 249 / 0.22) 0.14em, transparent 0.14em);
+  padding-inline: 0.04em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
 @utility lift {
