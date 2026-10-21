@@ -67,7 +67,6 @@ export default function Process() {
             </li>
           ))}
         </ol>
-
       </div>
     </section>
   );
