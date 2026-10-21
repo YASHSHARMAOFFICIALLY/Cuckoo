@@ -32,13 +32,6 @@ const steps = [
   },
 ];
 
-// Delivery windows stated in Services and FAQ: landing page 2–3 weeks, MVP 3–4 weeks.
-const timeline = [
-  { label: "Landing page", solid: 2, range: 1 },
-  { label: "MVP", solid: 3, range: 1 },
-];
-const span = ["col-span-1", "col-span-2", "col-span-3"];
-
 export default function Process() {
   return (
     <section id="process" className="bg-tint">
@@ -75,32 +68,6 @@ export default function Process() {
           ))}
         </ol>
 
-        <Reveal className="card mt-16 p-6 sm:p-8">
-          <h3 className="text-lg font-bold text-ink">How long it takes</h3>
-          <div
-            role="img"
-            aria-label="Landing pages take 2 to 3 weeks. MVPs take 3 to 4 weeks."
-            className="mt-6 space-y-5"
-          >
-            <div className="grid grid-cols-4 gap-2 text-xs font-semibold text-muted sm:pl-32" aria-hidden>
-              {[1, 2, 3, 4].map((w) => (
-                <span key={w} className="border-l border-line pl-2">Week {w}</span>
-              ))}
-            </div>
-            {timeline.map((t) => (
-              <div key={t.label} className="sm:flex sm:items-center sm:gap-4" aria-hidden>
-                <p className="mb-1.5 text-sm font-bold text-ink sm:mb-0 sm:w-28 sm:shrink-0">{t.label}</p>
-                <div className="grid h-9 flex-1 grid-cols-4 gap-2">
-                  <span className={`${span[t.solid - 1]} flex items-center rounded-full bg-accent pl-4 text-sm font-semibold text-white`}>
-                    {t.solid}–{t.solid + t.range} weeks
-                  </span>
-                  <span className="col-span-1 rounded-full border border-dashed border-brand bg-white/60" style={{ gridColumn: `span ${t.range}` }} />
-                </div>
-              </div>
-            ))}
-          </div>
-          <p className="mt-6 text-sm text-muted">Firm timeline agreed after the discovery call, before any work starts.</p>
-        </Reveal>
       </div>
     </section>
   );
