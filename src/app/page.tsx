@@ -1,7 +1,6 @@
 import Nav from "@/components/sections/Nav";
 import Hero from "@/components/sections/Hero";
 import JsonLd from "@/components/JsonLd";
-import WhatIs from "@/components/sections/WhatIs";
 import Work from "@/components/sections/Work";
 import Services from "@/components/sections/Services";
 import Process from "@/components/sections/Process";
@@ -17,7 +16,6 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <WhatIs />
         <Work />
         <Services />
         <Process />
