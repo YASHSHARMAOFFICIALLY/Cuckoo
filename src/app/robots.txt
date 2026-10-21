@@ -1,5 +1,31 @@
+# Search and AI crawlers are all welcome. Each group is explicit so no bot depends on the wildcard.
 User-agent: *
 Allow: /
 Content-Signal: search=yes, ai-input=yes
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# AI-readable site summary: https://cuckoo.agency/llms.txt
 Sitemap: https://cuckoo.agency/sitemap.xml

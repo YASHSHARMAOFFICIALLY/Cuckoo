@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Calculator from "./Calculator";
+import Logo from "@/components/ui/Logo";
 
 const title = "Free MVP Cost Calculator | Freelance Software Agency";
 const description =
@@ -17,8 +18,9 @@ export const metadata: Metadata = {
     url,
     title,
     description,
-    images: [{ url: "/og.png", width: 1200, height: 630 }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Cuckoo logo" }],
   },
+  twitter: { card: "summary_large_image", title, description, images: [{ url: "/og.png", alt: "Cuckoo logo" }] },
 };
 
 const faqs = [
@@ -67,6 +69,13 @@ const jsonLd = {
       },
     },
     {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://cuckoo.agency/" },
+        { "@type": "ListItem", position: 2, name: "MVP Cost Calculator", item: url },
+      ],
+    },
+    {
       "@type": "FAQPage",
       mainEntity: faqs.map((faq) => ({
         "@type": "Question",
@@ -89,9 +98,7 @@ export default function MvpCostCalculatorPage() {
       />
       <header className="border-b border-line bg-white">
         <nav className="wrap flex h-16 items-center justify-between" aria-label="Tool navigation">
-          <Link href="/" className="text-2xl font-semibold tracking-[-0.03em]" aria-label="cuckoo home">
-            cuckoo<span className="text-accent">.</span>
-          </Link>
+          <Logo priority />
           <Link href="/#services" className="text-sm font-medium text-muted transition-colors hover:text-ink">
             Software agency services
           </Link>

@@ -11,6 +11,9 @@ const nextConfig: NextConfig = {
       { source: "/calculator", destination: "/tools/mvp-cost-calculator", permanent: true },
     ];
   },
+  async headers() {
+    return [{ source: "/:file(llms|llms-full).txt", headers: [{ key: "Content-Type", value: "text/plain; charset=utf-8" }] }];
+  },
   partialPrefetching: true,
   turbopack: {
     rules: {

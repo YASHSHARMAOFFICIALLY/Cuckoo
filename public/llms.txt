@@ -1,6 +1,6 @@
 # cuckoo
 
-> cuckoo is an agency that designs and builds landing pages, MVPs, web apps and AI integrations for founders and startups. Clients are mainly US founders and startups. The client owns the design and code. A timeline is agreed before work starts.
+> cuckoo is an agency that designs and builds landing pages, MVPs, web apps and AI integrations for founders and startups. The client owns the design and code. A timeline is agreed before work starts.
 
 ## About
 
@@ -25,7 +25,7 @@
 
 ## Who we work with
 
-- [Founders and startups](https://cuckoo.agency/): Clients are mainly US founders and startups. Projects include landing pages, MVPs, web apps and AI integrations.
+- [Founders and startups](https://cuckoo.agency/): The site is aimed at founders. Projects include landing pages, MVPs, web apps and AI integrations.
 
 ## Example use cases
 
