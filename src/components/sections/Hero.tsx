@@ -27,12 +27,12 @@ function Column({ items, reverse }: { items: typeof projects; reverse?: boolean 
 export default function Hero() {
   const reversed = [...projects].reverse();
   return (
-    <section id="top" className="wrap grid grid-cols-1 items-center gap-16 min-h-svh pt-24 pb-16 sm:grid-cols-2 lg:grid-cols-[1.15fr_1fr]">
+    <section id="top" className="wrap grid grid-cols-1 items-center gap-16 pt-20 pb-16 sm:pt-24 sm:grid-cols-2 lg:grid-cols-[1fr_1fr] lg:pt-20 lg:pb-16">
       <div className="fade-up">
-        <h1 className="text-[3.25rem] leading-[0.98] font-bold tracking-[-0.05em] text-balance text-ink sm:text-6xl lg:text-7xl xl:text-[6.5rem]">
+        <h1 className="text-[2.75rem] leading-[1.02] font-bold tracking-[-0.045em] text-balance text-ink sm:text-6xl lg:text-[4.5rem] xl:text-[5.25rem]">
           Your idea, designed, built and <span className="hl">live in weeks</span>.
         </h1>
-        <p className="mt-8 max-w-[34rem] text-lg leading-relaxed text-pretty text-muted sm:text-xl">
+        <p className="mt-6 max-w-[38rem] text-lg leading-relaxed text-pretty text-muted sm:text-xl">
           We design and build landing pages and MVPs for founders, from first sketch to production.
         </p>
         <div className="mt-10 grid grid-cols-1 sm:flex">
