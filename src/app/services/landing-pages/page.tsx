@@ -30,7 +30,7 @@ const faqs: FaqItem[] = [
   {
     q: "How does payment work?",
     k: "50% upfront to book your slot and 50% at launch.",
-    a: " The calculator on this site gives a planning range before you talk to anyone.",
+    a: " The price is agreed after a free 15-minute call, before any work starts.",
   },
   usClientsFaq,
 ];
@@ -54,11 +54,6 @@ export default function LandingPagesPage() {
             ["Revisions", "Unlimited within the agreed scope"],
           ]}
         />
-        <p>
-          <Link href="/tools/mvp-cost-calculator" className={linkClass}>
-            Estimate your landing page budget
-          </Link>
-        </p>
       </Block>
       <Block title="What you get">
         <Bullets

@@ -60,7 +60,7 @@ export default function AboutPage() {
           </li>
           <li>Web apps and AI integrations</li>
           <li>
-            <Link href="/pricing#retainer" className={linkClass}>Monthly retainers</Link> for teams that keep shipping
+            <Link href="/services/monthly-retainer" className={linkClass}>Monthly retainers</Link> for teams that keep shipping
           </li>
         </ul>
       </Block>

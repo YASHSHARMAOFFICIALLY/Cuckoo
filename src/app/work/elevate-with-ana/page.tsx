@@ -9,7 +9,12 @@ const path = "/work/elevate-with-ana";
 const description =
   "cuckoo designed and built Elevate With Ana, a membership and course platform for a Kriya Yoga teacher, with courses, live sessions and a 7-day initiation flow.";
 
-export const metadata = pageMetadata(path, "Elevate With Ana: membership and course platform | cuckoo work", description);
+export const metadata = pageMetadata(
+  path,
+  "Elevate With Ana: membership and course platform | cuckoo work",
+  description,
+  { url: "/work/ewa.jpg", width: 1600, height: 756, alt: "Elevate With Ana homepage" },
+);
 
 const schema = {
   "@type": "CreativeWork",

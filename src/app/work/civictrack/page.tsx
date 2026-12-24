@@ -9,7 +9,12 @@ const path = "/work/civictrack";
 const description =
   "CivicTrack is a hackathon project, not a client build. Team CUCKOO made it in a weekend for TEZHACK 2026: citizens report public issues and departments resolve them in public.";
 
-export const metadata = pageMetadata(path, "CivicTrack: public issue tracker (TEZHACK 2026 hackathon) | cuckoo", description);
+export const metadata = pageMetadata(
+  path,
+  "CivicTrack: public issue tracker (TEZHACK 2026 hackathon) | cuckoo",
+  description,
+  { url: "/work/civictrack.jpg", width: 1600, height: 756, alt: "CivicTrack homepage" },
+);
 
 const schema = {
   "@type": "CreativeWork",

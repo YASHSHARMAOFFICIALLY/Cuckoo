@@ -15,7 +15,7 @@
 - [MVP development](https://cuckoo.agency/services/mvp-development): For founders who need a focused first product release. Delivery can include core flows, authentication and payments, with code the client's next hire can continue.
 - [Web app development](https://cuckoo.agency/#services): For founders and startups that need a web application. cuckoo designs and builds the web app.
 - [AI integrations](https://cuckoo.agency/#services): For founders and startups adding AI to a product or workflow. cuckoo designs and builds the integration.
-- [Ongoing development retainers](https://cuckoo.agency/pricing#retainer): For teams that continue shipping after launch. Delivery includes ongoing design and development with flexible monthly scope.
+- [Ongoing development retainers](https://cuckoo.agency/services/monthly-retainer): For teams that continue shipping after launch. Delivery includes ongoing design and development with flexible monthly scope.
 - [Product design](https://cuckoo.agency/#process): For founders who need product flows and screens defined before development. Delivery includes mapped pages and flows, Figma design and revisions within the agreed scope.
 
 ## How we work
@@ -57,6 +57,7 @@
 - [About](https://cuckoo.agency/about): Who runs cuckoo, what it builds and which companies it is not affiliated with.
 - [MVP development](https://cuckoo.agency/services/mvp-development): Scope, timeline, payment and FAQ for MVP builds.
 - [Landing pages](https://cuckoo.agency/services/landing-pages): Scope, timeline, payment and FAQ for landing pages.
+- [Monthly retainer](https://cuckoo.agency/services/monthly-retainer): Ongoing Next.js design and development, billed monthly.
 - [Work](https://cuckoo.agency/work): Client project and hackathon build, with a page for each.
 - [Pricing](https://cuckoo.agency/pricing): Payment terms, timelines, retainer and what is not included.
 - [MVP Cost Calculator](https://cuckoo.agency/tools/mvp-cost-calculator): A free tool that gives an instant planning estimate for project budget and timeline. It requires no signup.

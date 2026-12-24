@@ -1,6 +1,6 @@
 import Link from "next/link";
 import PageShell from "@/components/PageShell";
-import { Block, Bullets, linkClass } from "@/components/ui/Block";
+import { Block, Bullets } from "@/components/ui/Block";
 import type { FaqItem } from "@/content/faq";
 import { pageMetadata } from "@/content/site";
 
@@ -25,7 +25,7 @@ const offers = [
   },
   {
     name: "Monthly retainer",
-    href: "#retainer",
+    href: "/services/monthly-retainer",
     timeline: "Updates in 24–48 hours",
     payment: "Billed monthly, pause anytime",
   },
@@ -39,8 +39,8 @@ const faqs: FaqItem[] = [
   },
   {
     q: "How much will my project cost?",
-    k: "The free calculator gives a planning range in US dollars.",
-    a: " It is an estimate, not a quote. You get the price and a firm timeline after a 15-minute call, before any work starts.",
+    k: "It depends on scope, so we talk first.",
+    a: " You get the price and a firm timeline after a free 15-minute call, before any work starts.",
   },
   {
     q: "How do revisions work?",
@@ -59,7 +59,7 @@ export default function PricingPage() {
     <PageShell
       crumbs={[{ name: "Pricing", path: "/pricing" }]}
       title="Pricing and how we work"
-      answer="cuckoo works three ways: a landing page in 2–3 weeks, an MVP in 3–4 weeks, or a monthly retainer with updates in 24–48 hours that you can pause anytime. Projects are paid 50% upfront and 50% at launch, and the price is agreed before work starts."
+      answer="cuckoo works three ways: a landing page in 2–3 weeks, an MVP in 3–4 weeks, or a monthly retainer with updates in 24–48 hours that you can pause anytime. Projects are paid 50% upfront and 50% at launch, and the price is agreed after a free 15-minute call, before work starts."
       faqs={faqs}
     >
       <section className="wrap pb-14 sm:pb-16">
@@ -90,14 +90,12 @@ export default function PricingPage() {
           ))}
         </div>
       </section>
-      <Block title="Get a planning range">
-        <p>
-          The{" "}
-          <Link href="/tools/mvp-cost-calculator" className={linkClass}>
-            MVP cost calculator
-          </Link>{" "}
-          gives a budget and timeline range from four questions. No signup.
-        </p>
+      <Block title="How you get a price">
+        <ol className="list-decimal space-y-3 pl-6 marker:font-semibold marker:text-ink">
+          <li>Book a free 15-minute call and tell us what you&apos;re building.</li>
+          <li>We agree what goes in the first version and what waits.</li>
+          <li>You get a price and a firm timeline. Nothing starts until you say yes.</li>
+        </ol>
       </Block>
       <div id="retainer" className="scroll-mt-24">
         <Block title="Monthly retainer">

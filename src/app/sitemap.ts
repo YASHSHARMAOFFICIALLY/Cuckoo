@@ -6,6 +6,7 @@ const pages = [
   { path: "/", lastModified: "2026-12-25" },
   { path: "/services/mvp-development", lastModified: "2026-12-25" },
   { path: "/services/landing-pages", lastModified: "2026-12-25" },
+  { path: "/services/monthly-retainer", lastModified: "2026-12-25" },
   { path: "/work", lastModified: "2026-12-25" },
   { path: "/work/elevate-with-ana", lastModified: "2026-12-25" },
   { path: "/work/civictrack", lastModified: "2026-12-25" },

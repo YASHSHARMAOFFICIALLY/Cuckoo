@@ -20,7 +20,7 @@ const faqs: FaqItem[] = [
   {
     q: "How much does an MVP cost?",
     k: "It depends on scope, platforms and deadline.",
-    a: " The free MVP cost calculator gives a planning range in under a minute. It is an estimate, not a quote. The price is agreed before work starts.",
+    a: " You get a price on a free 15-minute call, once we know what version one needs. It is agreed before any work starts.",
   },
   {
     q: "Who owns the code?",
@@ -54,11 +54,6 @@ export default function MvpDevelopmentPage() {
             ["Progress", "Preview links every few days"],
           ]}
         />
-        <p>
-          <Link href="/tools/mvp-cost-calculator" className={linkClass}>
-            Estimate your MVP budget
-          </Link>
-        </p>
       </Block>
       <Block title="What's in version one">
         <Bullets

@@ -22,7 +22,7 @@ const services = [
     body: "Ongoing design and development for teams that keep shipping after launch.",
     time: ["24–48", "hours per update"],
     points: ["Flexible scope, month to month", "Pause or stop anytime"],
-    link: { label: "How the retainer works", href: "/pricing#retainer" },
+    link: { label: "How the retainer works", href: "/services/monthly-retainer" },
   },
 ];
 
@@ -58,13 +58,6 @@ export default function Services() {
             </Reveal>
           ))}
         </div>
-        <p className="mt-8 text-lg text-muted">
-          Budgeting first?{" "}
-          <Link href="/tools/mvp-cost-calculator" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-hover">
-            Estimate your build
-          </Link>{" "}
-          with the free calculator.
-        </p>
       </div>
     </section>
   );

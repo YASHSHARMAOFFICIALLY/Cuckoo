@@ -5,6 +5,7 @@ import { EMAIL, founder } from "@/content/site";
 const pages = [
   { label: "Landing pages", href: "/services/landing-pages" },
   { label: "MVP development", href: "/services/mvp-development" },
+  { label: "Monthly retainer", href: "/services/monthly-retainer" },
   { label: "Work", href: "/work" },
   { label: "Pricing", href: "/pricing" },
   { label: "MVP cost calculator", href: "/tools/mvp-cost-calculator" },

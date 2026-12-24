@@ -10,7 +10,6 @@ const links = [
   { label: "Services", href: "/#services" },
   { label: "Pricing", href: "/pricing" },
   { label: "About", href: "/about" },
-  { label: "Cost calculator", href: "/tools/mvp-cost-calculator" },
 ];
 
 // Toggles data-scrolled on <header> directly: no state, no re-render per scroll event.

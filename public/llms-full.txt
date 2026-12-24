@@ -118,6 +118,7 @@ LinkedIn: https://www.linkedin.com/in/buildwithyash/
 - [About](https://cuckoo.agency/about): Who runs cuckoo, what it builds and which companies it is not affiliated with.
 - [MVP development](https://cuckoo.agency/services/mvp-development): Scope, timeline, payment and FAQ for MVP builds.
 - [Landing pages](https://cuckoo.agency/services/landing-pages): Scope, timeline, payment and FAQ for landing pages.
+- [Monthly retainer](https://cuckoo.agency/services/monthly-retainer): Ongoing Next.js design and development, billed monthly.
 - [Work](https://cuckoo.agency/work): Client project and hackathon build, with a page for each.
 - [Pricing](https://cuckoo.agency/pricing): Payment terms, timelines, retainer and what is not included.
 - [MVP Cost Calculator](https://cuckoo.agency/tools/mvp-cost-calculator): A free tool that gives an instant planning estimate for project budget and timeline. It requires no signup.
