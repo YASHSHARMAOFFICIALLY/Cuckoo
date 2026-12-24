@@ -1,10 +1,12 @@
 # cuckoo
 
-> cuckoo is an agency that designs and builds landing pages, MVPs, web apps and AI integrations for founders and startups. The client owns the design and code. A timeline is agreed before work starts.
+> cuckoo (cuckoo.agency) is a small web studio run by Yash Sharma. It designs and builds Next.js landing pages in 2–3 weeks and MVPs in 3–4 weeks for startup founders, including in the US, plus web apps and AI integrations. The client owns the design and code. Projects are paid 50% upfront and 50% at launch.
 
 ## About
 
 cuckoo provides design and software development for founders and startups. Work can run from the first sketch through production.
+
+cuckoo is run by Yash Sharma, a software engineer (https://buildwithyash.com). It is not affiliated with Cuckoo Pte Ltd (Singapore) or Cuckoo Design (Salford, UK).
 
 Clients own the source code, Figma files and project assets. Work is deployed in the client's accounts. Hosting, domain and analytics are set up under the client's name.
 
@@ -113,6 +115,11 @@ LinkedIn: https://www.linkedin.com/in/buildwithyash/
 ## Pages
 
 - [Homepage](https://cuckoo.agency/): Agency overview, selected work, services, process, ownership, FAQ and contact.
+- [About](https://cuckoo.agency/about): Who runs cuckoo, what it builds and which companies it is not affiliated with.
+- [MVP development](https://cuckoo.agency/services/mvp-development): Scope, timeline, payment and FAQ for MVP builds.
+- [Landing pages](https://cuckoo.agency/services/landing-pages): Scope, timeline, payment and FAQ for landing pages.
+- [Work](https://cuckoo.agency/work): Client project and hackathon build, with a page for each.
+- [Pricing](https://cuckoo.agency/pricing): Payment terms, timelines, retainer and what is not included.
 - [MVP Cost Calculator](https://cuckoo.agency/tools/mvp-cost-calculator): A free tool that gives an instant planning estimate for project budget and timeline. It requires no signup.
 - [llms.txt](https://cuckoo.agency/llms.txt): Structured index of site information and links.
 - [llms-full.txt](https://cuckoo.agency/llms-full.txt): This full text file.

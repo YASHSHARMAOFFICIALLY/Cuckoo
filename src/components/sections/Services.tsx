@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Reveal from "@/components/ui/Reveal";
 import SectionHeading from "@/components/ui/SectionHeading";
 
@@ -7,18 +8,21 @@ const services = [
     body: "A fast, sharp site that explains what you do and turns visitors into signups.",
     time: ["2–3", "weeks"],
     points: ["Copy structure and design in Figma", "Built in Next.js, tuned for speed"],
+    link: { label: "Landing page details", href: "/services/landing-pages" },
   },
   {
     title: "App or MVP build",
     body: "The first real version of your product, scoped tight so you can ship and learn.",
     time: ["3–4", "weeks"],
     points: ["Core flows, auth and payments", "Clean code your next hire can pick up"],
+    link: { label: "MVP details", href: "/services/mvp-development" },
   },
   {
     title: "Monthly retainer",
     body: "Ongoing design and development for teams that keep shipping after launch.",
     time: ["24–48", "hours per update"],
     points: ["Flexible scope, month to month", "Pause or stop anytime"],
+    link: { label: "How the retainer works", href: "/pricing#retainer" },
   },
 ];
 
@@ -45,10 +49,22 @@ export default function Services() {
                     </li>
                   ))}
                 </ul>
+                <div className="mt-auto pt-6">
+                  <Link href={s.link.href} className="inline-flex min-h-10 items-center font-semibold text-accent underline underline-offset-4 hover:text-accent-hover">
+                    {s.link.label}
+                  </Link>
+                </div>
               </article>
             </Reveal>
           ))}
         </div>
+        <p className="mt-8 text-lg text-muted">
+          Budgeting first?{" "}
+          <Link href="/tools/mvp-cost-calculator" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-hover">
+            Estimate your build
+          </Link>{" "}
+          with the free calculator.
+        </p>
       </div>
     </section>
   );

@@ -5,7 +5,7 @@ import { CALENDLY_URL } from "@/components/ui/CallButton";
 
 const projectTypes = [
   { label: "Landing page", cost: 3500, weeks: 2 },
-  { label: "MVP", cost: 9500, weeks: 4 },
+  { label: "MVP", cost: 9500, weeks: 3.3 },
   { label: "Web app", cost: 15000, weeks: 6 },
   { label: "AI integration", cost: 7500, weeks: 3 },
 ];
@@ -48,12 +48,12 @@ function ChoiceGroup({
   return (
     <fieldset>
       <legend className="text-sm font-semibold text-zinc-700">{legend}</legend>
-      <div className="mt-3 grid gap-2 sm:grid-cols-2">
+      <div className={`mt-3 grid gap-2 ${options.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
         {options.map((option, index) => (
           <label
             key={option.label}
             className={`cursor-pointer rounded-xl border p-3.5 transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ink has-[:focus-visible]:ring-offset-2 ${
-              value === index ? "border-accent bg-orange-50" : "border-line bg-white hover:border-zinc-300"
+              value === index ? "border-accent bg-tint" : "border-line bg-white hover:border-zinc-300"
             }`}
           >
             <input

@@ -9,6 +9,10 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/calculator", destination: "/tools/mvp-cost-calculator", permanent: true },
+      { source: "/services", destination: "/services/mvp-development", permanent: false },
+      { source: "/portfolio", destination: "/work", permanent: true },
+      { source: "/case-studies", destination: "/work", permanent: true },
+      { source: "/contact", destination: "/#contact", permanent: false },
     ];
   },
   async headers() {

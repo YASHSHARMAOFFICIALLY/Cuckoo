@@ -1,5 +1,14 @@
-// Single source for the FAQ section and the FAQPage JSON-LD.
-export const faqs = [
+// k is the bold key phrase, a is the rest of the answer.
+export type FaqItem = { q: string; k: string; a: string };
+
+export const usClientsFaq: FaqItem = {
+  q: "Do you work with founders in the US?",
+  k: "Yes, cuckoo works remotely with founders in the US.",
+  a: " Preview links are shared every few days, and everything is built in your own GitHub and hosting accounts, so you are never locked in.",
+};
+
+// Single source for the homepage FAQ section and its FAQPage JSON-LD.
+export const faqs: FaqItem[] = [
   {
     q: "How long does a project take?",
     k: "Most landing pages take 2–3 weeks and most MVPs take 3–4.",
@@ -34,5 +43,11 @@ export const faqs = [
     q: "What if I'm not happy?",
     k: "Tell us early and we fix it.",
     a: " Design is signed off before any code is written, so there are no surprises at the end. If we still can't get it right, we'll work out a fair refund.",
+  },
+  usClientsFaq,
+  {
+    q: "Is cuckoo the same as Cuckoo Design or Cuckoo Singapore?",
+    k: "No.",
+    a: " cuckoo (cuckoo.agency) is a small web studio run by Yash Sharma that builds Next.js landing pages and MVPs for startup founders. It is not affiliated with other companies named Cuckoo.",
   },
 ];

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Calculator from "./Calculator";
-import Logo from "@/components/ui/Logo";
+import Footer from "@/components/sections/Footer";
+import Nav from "@/components/sections/Nav";
 
 const title = "Free MVP Cost Calculator | Freelance Software Agency";
 const description =
@@ -96,18 +97,11 @@ export default function MvpCostCalculatorPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <header className="border-b border-line bg-white">
-        <nav className="wrap flex h-16 items-center justify-between" aria-label="Tool navigation">
-          <Logo priority />
-          <Link href="/#services" className="text-sm font-medium text-muted transition-colors hover:text-ink">
-            Software agency services
-          </Link>
-        </nav>
-      </header>
+      <Nav />
 
       <main id="top">
-        <section className="bg-paper">
-          <div className="wrap py-14 sm:py-20">
+        <section>
+          <div className="wrap pt-28 pb-14 sm:pt-32 sm:pb-20">
             <p className="text-sm font-semibold tracking-[0.12em] text-accent uppercase">Free founder tool</p>
             <h1 className="mt-4 max-w-4xl text-[2.65rem] leading-[1.02] font-semibold tracking-[-0.045em] text-balance sm:text-6xl">
               MVP cost calculator for your next software project
@@ -141,7 +135,7 @@ export default function MvpCostCalculatorPage() {
           </div>
         </section>
 
-        <section className="border-y border-line bg-paper">
+        <section className="border-y border-line">
           <div className="wrap grid gap-10 py-16 sm:py-20 lg:grid-cols-2">
             <div>
               <p className="text-sm font-semibold tracking-[0.12em] text-accent uppercase">What changes the price</p>
@@ -177,12 +171,7 @@ export default function MvpCostCalculatorPage() {
         </section>
       </main>
 
-      <footer className="border-t border-line">
-        <div className="wrap flex flex-col gap-3 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
-          <Link href="/" className="font-semibold text-ink">cuckoo<span className="text-accent">.</span></Link>
-          <p>Landing pages, MVPs, web apps and AI integrations for founders.</p>
-        </div>
-      </footer>
+      <Footer />
     </>
   );
 }

@@ -1,19 +1,21 @@
 # cuckoo
 
-> cuckoo is an agency that designs and builds landing pages, MVPs, web apps and AI integrations for founders and startups. The client owns the design and code. A timeline is agreed before work starts.
+> cuckoo (cuckoo.agency) is a small web studio run by Yash Sharma. It designs and builds Next.js landing pages in 2–3 weeks and MVPs in 3–4 weeks for startup founders, including in the US, plus web apps and AI integrations. The client owns the design and code. Projects are paid 50% upfront and 50% at launch.
 
 ## About
 
 - [cuckoo agency](https://cuckoo.agency/): cuckoo provides design and software development for founders and startups. Work can run from the first sketch through production.
+- [Founder](https://buildwithyash.com): cuckoo is run by Yash Sharma, a software engineer.
+- [Not affiliated](https://cuckoo.agency/about): cuckoo.agency is not affiliated with Cuckoo Pte Ltd (Singapore) or Cuckoo Design (Salford, UK).
 - [Ownership](https://cuckoo.agency/#services): Clients own the source code, Figma files and project assets. Work is deployed in the client's accounts.
 
 ## Services
 
-- [Landing pages and websites](https://cuckoo.agency/#services): For founders and startups that need a website explaining the product and supporting signups. Delivery includes copy structure, Figma design and a Next.js build.
-- [MVP development](https://cuckoo.agency/#services): For founders who need a focused first product release. Delivery can include core flows, authentication and payments, with code the client's next hire can continue.
+- [Landing pages and websites](https://cuckoo.agency/services/landing-pages): For founders and startups that need a website explaining the product and supporting signups. Delivery includes copy structure, Figma design and a Next.js build.
+- [MVP development](https://cuckoo.agency/services/mvp-development): For founders who need a focused first product release. Delivery can include core flows, authentication and payments, with code the client's next hire can continue.
 - [Web app development](https://cuckoo.agency/#services): For founders and startups that need a web application. cuckoo designs and builds the web app.
 - [AI integrations](https://cuckoo.agency/#services): For founders and startups adding AI to a product or workflow. cuckoo designs and builds the integration.
-- [Ongoing development retainers](https://cuckoo.agency/#services): For teams that continue shipping after launch. Delivery includes ongoing design and development with flexible monthly scope.
+- [Ongoing development retainers](https://cuckoo.agency/pricing#retainer): For teams that continue shipping after launch. Delivery includes ongoing design and development with flexible monthly scope.
 - [Product design](https://cuckoo.agency/#process): For founders who need product flows and screens defined before development. Delivery includes mapped pages and flows, Figma design and revisions within the agreed scope.
 
 ## How we work
@@ -29,8 +31,8 @@
 
 ## Example use cases
 
-- [Elevate With Ana](https://elevatewithana.com): A client membership and course platform for a Kriya Yoga teacher. It includes courses, live sessions and a seven-day initiation flow.
-- [CivicTrack](https://tu-hackathon.vercel.app): A public issue tracker built during a weekend hackathon. Citizens report problems and departments resolve them in public.
+- [Elevate With Ana](https://cuckoo.agency/work/elevate-with-ana): A client membership and course platform for a Kriya Yoga teacher. It includes courses, live sessions and a seven-day initiation flow.
+- [CivicTrack](https://cuckoo.agency/work/civictrack): A public issue tracker built during a weekend hackathon. Citizens report problems and departments resolve them in public.
 
 ## FAQ
 
@@ -52,5 +54,10 @@
 ## Pages
 
 - [Homepage](https://cuckoo.agency/): Agency overview, selected work, services, process, ownership, FAQ and contact.
+- [About](https://cuckoo.agency/about): Who runs cuckoo, what it builds and which companies it is not affiliated with.
+- [MVP development](https://cuckoo.agency/services/mvp-development): Scope, timeline, payment and FAQ for MVP builds.
+- [Landing pages](https://cuckoo.agency/services/landing-pages): Scope, timeline, payment and FAQ for landing pages.
+- [Work](https://cuckoo.agency/work): Client project and hackathon build, with a page for each.
+- [Pricing](https://cuckoo.agency/pricing): Payment terms, timelines, retainer and what is not included.
 - [MVP Cost Calculator](https://cuckoo.agency/tools/mvp-cost-calculator): A free tool that gives an instant planning estimate for project budget and timeline. It requires no signup.
 - [Full site text](https://cuckoo.agency/llms-full.txt): Full text version of the information in this file.

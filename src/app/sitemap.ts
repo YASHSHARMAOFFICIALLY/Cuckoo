@@ -1,11 +1,19 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/content/site";
 
-const base = "https://cuckoo.agency";
+// ponytail: static page list. Add a page by hand, and bump its date when its content changes.
+const pages = [
+  { path: "/", lastModified: "2026-12-25" },
+  { path: "/services/mvp-development", lastModified: "2026-12-25" },
+  { path: "/services/landing-pages", lastModified: "2026-12-25" },
+  { path: "/work", lastModified: "2026-12-25" },
+  { path: "/work/elevate-with-ana", lastModified: "2026-12-25" },
+  { path: "/work/civictrack", lastModified: "2026-12-25" },
+  { path: "/pricing", lastModified: "2026-12-25" },
+  { path: "/about", lastModified: "2026-12-25" },
+  { path: "/tools/mvp-cost-calculator", lastModified: "2026-12-25" },
+];
 
-// ponytail: static page list, add entries by hand when a page is added.
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    { url: `${base}/`, changeFrequency: "monthly", priority: 1 },
-    { url: `${base}/tools/mvp-cost-calculator`, changeFrequency: "monthly", priority: 0.7 },
-  ];
+  return pages.map(({ path, lastModified }) => ({ url: `${SITE_URL}${path}`, lastModified }));
 }
